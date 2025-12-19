@@ -1,0 +1,8 @@
+PD test start time: Fri Dec 19 08:37:50 2025
+Args: {'task': 'tianyi_arm', 'headless': True, 'num_envs': 1, 'steps': 400, 'target_pos': 0.5, 'log_interval': 10, 'physics_engine': SimType.SIM_PHYSX, 'sim_device_type': 'cuda', 'sim_device_id': 0, 'sim_device': 'cuda:0', 'use_gpu': True, 'use_gpu_pipeline': True, 'subscenes': 1, 'num_threads': 0, 'resume': False, 'run_name': '', 'experiment_name': 'tianyi_arm'}
+
+Failed to create env via task_registry.make_env: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
